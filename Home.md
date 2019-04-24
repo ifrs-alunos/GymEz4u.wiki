@@ -12,9 +12,14 @@
 
 ## UMLs - use cases 0002
 
+Administardor
 ![UML Admin](https://i.ibb.co/qknK4zw/Use-Case-Administrador-1-1.jpg)
 
-![UML Cliente primário (Academias)](https://i.ibb.co/VMGBrNQ/Screenshot-1.png)
+
+
+Clientes
+
+![UML Cliente primário (Academias)](https://i.ibb.co/nQykZ0n/Screenshot-1.png)
 
 ![UML Cliente Secunário (Ações gerais Cliente final)](https://i.ibb.co/SQFgD37/Screenshot-2.png)
 
